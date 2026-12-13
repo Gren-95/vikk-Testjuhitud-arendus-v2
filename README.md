@@ -2,6 +2,22 @@
 
 TDD projekt ORM ja mockidega - ÕV4, ÕV5, ÕV6 harjutus.
 
+![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
+![Jest](https://img.shields.io/badge/Jest-C21325?logo=jest&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?logo=prisma&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white)
+
+![Jesti väljund: 14 testi läbitud ja katvuse tabel](docs/screenshots/jest-testid.png)
+
+*Testide käivitamine käsuga `npm run test:coverage`.*
+
+## Ekraanipildid
+
+![Istanbuli HTML-katvuse raport: kataloogide kaupa katvus](docs/screenshots/katvuse-raport.png)
+
+*HTML-katvuse raport (`coverage/lcov-report/index.html`), mis tekib katvusega testide käivitamisel.*
+
 ## Domeen
 
 **Fitness koolitusregistreerimise süsteem**
